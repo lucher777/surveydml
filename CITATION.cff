@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use surveydml in academic research, please cite this software."
+title: "surveydml: Design-Based Double Machine Learning for Complex Surveys in Python"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: "MIT"
+repository-code: "https://github.com/lucher777/surveydml"
+authors:
+  - family-names: "Liu"
+    given-names: "Kang"
+    orcid: "https://orcid.org/0009-0004-3214-505X"
+    affiliation: "Faculty of Education, Shandong Normal University, Jinan, China"
+keywords:
+  - Complex Survey Sampling
+  - Double/Debiased Machine Learning
+  - Replicate Weights
+  - Taylor Linearization
+  - Plausible Values
+  - Heterogeneous Treatment Effects
+  - Quantile Treatment Effects
